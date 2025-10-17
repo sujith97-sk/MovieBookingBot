@@ -1,0 +1,124 @@
+body {
+    background: #121212;
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.chat-container {
+    width: 600px;
+    max-width: 95%;
+    height: 700px;
+    background: #1e1e1e;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 0 20px #000;
+}
+
+.chat-box {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-container {
+    display: flex;
+    padding: 10px;
+    background: #222;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    margin-left: 8px;
+    padding: 12px 18px;
+    background: #e50914;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.user-msg, .bot-msg {
+    padding: 12px 16px;
+    border-radius: 12px;
+    max-width: 85%;
+    word-wrap: break-word;
+    line-height: 1.4;
+}
+
+.user-msg {
+    background: #007bff;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+}
+
+.bot-msg {
+    background: #333;
+    color: white;
+    margin-right: auto;
+    text-align: left;
+}
+
+.bot-msg img {
+    display: block;
+    margin: 5px 0;
+    max-width: 150px;
+    border-radius: 8px;
+}
+
+.bot-msg button {
+    background: #555;
+    margin: 5px 5px 0 0;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.bot-msg button:hover {
+    background: #777;
+}
+
+.seat-btn {
+    margin: 3px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    cursor: pointer;
+    background: #333;
+    color: white;
+}
+.seat-btn:hover { background: #777; }
+
+.booking-card {
+    border: 1px solid #555;
+    padding: 12px;
+    border-radius: 10px;
+    background: #222;
+    margin-bottom: 8px;
+}
+
+.booking-card strong { color: #ffce00; }
+
+.chat-box::-webkit-scrollbar { width: 8px; }
+.chat-box::-webkit-scrollbar-thumb { background: #555; border-radius: 4px; }
+.chat-box::-webkit-scrollbar-track { background: #1e1e1e; }
